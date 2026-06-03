@@ -1,0 +1,38 @@
+[
+  {
+    "id": 0,
+    "name": "Depot",
+    "lat": 52.2297,
+    "lng": 21.0122
+  },
+  {
+    "id": 1,
+    "name": "Customer A",
+    "lat": 52.2350,
+    "lng": 21.0200
+  },
+  {
+    "id": 2,
+    "name": "Customer B",
+    "lat": 52.2200,
+    "lng": 21.0000
+  },
+  {
+    "id": 3,
+    "name": "Customer C",
+    "lat": 52.2400,
+    "lng": 21.0050
+  },
+  {
+    "id": 4,
+    "name": "Customer D",
+    "lat": 52.2250,
+    "lng": 21.0300
+  },
+  {
+    "id": 5,
+    "name": "Customer E",
+    "lat": 52.2150,
+    "lng": 21.0180
+  }
+]

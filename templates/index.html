@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delivery Route Optimization</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Delivery Route Optimization</h1>
+
+    <div class="controls">
+        <button id="show-nn">Show Nearest Neighbor</button>
+        <button id="show-bf">Show Brute Force</button>
+        <button id="clear-route">Clear Route</button>
+    </div>
+
+    <div id="info-panel">
+        <p><strong>Selected algorithm:</strong> <span id="algo-name">None</span></p>
+        <p><strong>Route:</strong> <span id="route-text">-</span></p>
+        <p><strong>Total distance:</strong> <span id="route-distance">-</span></p>
+        <p><strong>Execution time:</strong> <span id="route-time">-</span></p>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/map.js') }}"></script>
+</body>
+</html>
