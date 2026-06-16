@@ -1,38 +1,44 @@
 [
-  {
-    "id": 0,
-    "name": "Depot",
-    "lat": 52.2297,
-    "lng": 21.0122
-  },
-  {
-    "id": 1,
-    "name": "Customer A",
-    "lat": 52.2350,
-    "lng": 21.0200
-  },
-  {
-    "id": 2,
-    "name": "Customer B",
-    "lat": 52.2200,
-    "lng": 21.0000
-  },
-  {
-    "id": 3,
-    "name": "Customer C",
-    "lat": 52.2400,
-    "lng": 21.0050
-  },
-  {
-    "id": 4,
-    "name": "Customer D",
-    "lat": 52.2250,
-    "lng": 21.0300
-  },
-  {
-    "id": 5,
-    "name": "Customer E",
-    "lat": 52.2150,
-    "lng": 21.0180
-  }
+    {
+        "id": 0,
+        "name": "Plac Grunwaldzki",
+        "lat": 51.1118,
+        "lng": 17.0600
+    },
+    {
+        "id": 1,
+        "name": "Politechnika Wroclawska",
+        "lat": 51.1079,
+        "lng": 17.0619
+    },
+    {
+        "id": 2,
+        "name": "Wydzial Architektury",
+        "lat": 51.1163,
+        "lng": 17.0529
+    },
+    {
+        "id": 3,
+        "name": "Wroclavia",
+        "lat": 51.0988,
+        "lng": 17.0365
+    },
+    {
+        "id": 4,
+        "name": "Rynek",
+        "lat": 51.1102,
+        "lng": 17.0317
+    },
+    {
+        "id": 5,
+        "name": "Polanowice",
+        "lat": 51.1580,
+        "lng": 17.0380
+    },
+    {
+        "id": 6,
+        "name": "Powstancow Slaskich",
+        "lat": 51.0933,
+        "lng": 17.0203
+    }
 ]

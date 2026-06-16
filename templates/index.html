@@ -3,29 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <title>Delivery Route Optimization</title>
-
     <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <h1>Delivery Route Optimization</h1>
 
-    <div class="controls">
-        <button id="show-nn">Show Nearest Neighbor</button>
-        <button id="show-bf">Show Brute Force</button>
-        <button id="clear-route">Clear Route</button>
+<div class="loading-overlay" id="loading-overlay">
+    <div class="spinner"></div>
+    <span id="loading-msg">Computing routes…</span>
+</div>
+
+<header>
+    <div>
+        <h1>Delivery Route Optimization</h1>
+        <div class="subtitle">Compare algorithms for the Travelling Salesman Problem</div>
     </div>
+</header>
 
-    <div id="info-panel">
-        <p><strong>Selected algorithm:</strong> <span id="algo-name">None</span></p>
-        <p><strong>Route:</strong> <span id="route-text">-</span></p>
-        <p><strong>Total distance:</strong> <span id="route-distance">-</span></p>
-        <p><strong>Execution time:</strong> <span id="route-time">-</span></p>
-    </div>
+<div class="main-layout">
 
+    <!-- ── Sidebar ── -->
+    <aside class="sidebar">
+
+        <div class="sidebar-section">
+            <h2>Dataset</h2>
+            <div class="dataset-tabs">
+                <button class="dataset-tab active" data-dataset="small">
+                    Small<span class="ds-count">5 stops</span>
+                </button>
+                <button class="dataset-tab" data-dataset="medium">
+                    Medium<span class="ds-count">15 stops</span>
+                </button>
+                <button class="dataset-tab" data-dataset="large">
+                    Large<span class="ds-count">30 stops</span>
+                </button>
+            </div>
+            <div class="dataset-hint" id="dataset-hint"></div>
+        </div>
+
+        <div class="sidebar-section">
+            <h2>Algorithms</h2>
+            <button class="algo-btn nn" id="show-nn">
+                <span class="dot"></span>
+                Nearest Neighbor
+            </button>
+            <button class="algo-btn bf" id="show-bf">
+                <span class="dot"></span>
+                Brute Force
+            </button>
+            <button class="algo-btn hk" id="show-hk">
+                <span class="dot"></span>
+                Held-Karp (Optimal)
+            </button>
+            <button class="algo-btn ga" id="show-ga">
+                <span class="dot"></span>
+                Genetic Algorithm
+            </button>
+            <button class="algo-btn to" id="show-to">
+                <span class="dot"></span>
+                2-opt
+            </button>
+            <br>
+            <button class="btn-clear" id="clear-route">✕ Clear route</button>
+            <div class="route-loading" id="route-loading">Fetching road geometry…</div>
+        </div>
+
+        <div class="sidebar-section">
+            <h2>Selected Route</h2>
+            <div class="info-card" id="info-card">
+                <div class="placeholder">Click an algorithm to display its route on the map.</div>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <h2>Comparison</h2>
+            <table class="compare-table" id="compare-table">
+                <thead>
+                    <tr>
+                        <th>Algorithm</th>
+                        <th>Type</th>
+                        <th>Complexity</th>
+                        <th>Distance</th>
+                        <th>Travel time</th>
+                        <th>Calc (s)</th>
+                    </tr>
+                </thead>
+                <tbody id="compare-body">
+                    <tr><td colspan="6" style="color:#bbb;font-style:italic;padding:8px 6px;">Loading…</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="sidebar-section" style="flex:1">
+            <h2>About</h2>
+            <p style="font-size:0.8rem;color:#666;line-height:1.55">
+                <strong>Nearest Neighbor</strong> greedily picks the closest unvisited node — fast but suboptimal.<br><br>
+                <strong>Brute Force</strong> tries every permutation — exact but disabled above 12 stops.<br><br>
+                <strong>Held-Karp</strong> uses dynamic programming — optimal, disabled above 22 stops.<br><br>
+                <strong>Genetic Algorithm</strong> evolves routes via selection, crossover and mutation — near-optimal and scalable.<br><br>
+                <strong>2-opt</strong> reverses route segments to remove crossings — fast local search, often near-optimal.
+            </p>
+        </div>
+
+    </aside>
+
+    <!-- ── Map ── -->
     <div id="map"></div>
 
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-    <script src="{{ url_for('static', filename='js/map.js') }}"></script>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='js/map.js') }}"></script>
 </body>
 </html>

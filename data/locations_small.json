@@ -1,0 +1,7 @@
+[
+    { "id": 0, "name": "Plac Grunwaldzki",       "lat": 51.1118, "lng": 17.0600 },
+    { "id": 1, "name": "Politechnika Wroclawska", "lat": 51.1079, "lng": 17.0619 },
+    { "id": 2, "name": "Wydzial Architektury",    "lat": 51.1163, "lng": 17.0529 },
+    { "id": 3, "name": "Wroclavia",               "lat": 51.0988, "lng": 17.0365 },
+    { "id": 4, "name": "Rynek",                   "lat": 51.1102, "lng": 17.0317 }
+]

@@ -1,0 +1,17 @@
+[
+    { "id": 0,  "name": "Plac Grunwaldzki",       "lat": 51.1118, "lng": 17.0600 },
+    { "id": 1,  "name": "Politechnika Wroclawska", "lat": 51.1079, "lng": 17.0619 },
+    { "id": 2,  "name": "Wydzial Architektury",    "lat": 51.1163, "lng": 17.0529 },
+    { "id": 3,  "name": "Wroclavia",               "lat": 51.0988, "lng": 17.0365 },
+    { "id": 4,  "name": "Rynek",                   "lat": 51.1102, "lng": 17.0317 },
+    { "id": 5,  "name": "Polanowice",              "lat": 51.1580, "lng": 17.0380 },
+    { "id": 6,  "name": "Powstancow Slaskich",     "lat": 51.0933, "lng": 17.0203 },
+    { "id": 7,  "name": "Dworzec Glowny",          "lat": 51.0997, "lng": 17.0368 },
+    { "id": 8,  "name": "Ostrow Tumski",           "lat": 51.1147, "lng": 17.0464 },
+    { "id": 9,  "name": "Park Szczytnicki",        "lat": 51.1067, "lng": 17.0769 },
+    { "id": 10, "name": "Aquapark Wroclaw",        "lat": 51.1317, "lng": 17.0231 },
+    { "id": 11, "name": "Nadodrze",                "lat": 51.1233, "lng": 17.0400 },
+    { "id": 12, "name": "Galeria Magnolia",        "lat": 51.1133, "lng": 16.9836 },
+    { "id": 13, "name": "Krzyki",                  "lat": 51.0717, "lng": 17.0383 },
+    { "id": 14, "name": "Hala Targowa",            "lat": 51.1080, "lng": 17.0467 }
+]
