@@ -4,6 +4,9 @@ import traceback
 import time
 import requests
 from flask import Flask, jsonify, render_template, request
+from dotenv import load_dotenv
+
+load_dotenv()
 
 from algorithms.ors_matrix import build_distance_matrix_ors as build_distance_matrix
 from algorithms.nearest_neighbor import nearest_neighbor
@@ -14,7 +17,7 @@ from algorithms.two_opt import two_opt
 
 app = Flask(__name__)
 
-API_KEY = os.environ.get("ORS_API_KEY", "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjA4NTg4YjJkOGU0MzRmZWE4ZGZmODQ0ZTdjODU5NGQwIiwiaCI6Im11cm11cjY0In0=")
+API_KEY = os.environ.get("ORS_API_KEY")
 
 DATASETS = {
     "small":  "data/locations_small.json",

@@ -1,7 +1,10 @@
 import os
 import requests
+from dotenv import load_dotenv
 
-API_KEY = os.environ.get("ORS_API_KEY", "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjA4NTg4YjJkOGU0MzRmZWE4ZGZmODQ0ZTdjODU5NGQwIiwiaCI6Im11cm11cjY0In0=")
+load_dotenv()
+
+API_KEY = os.environ.get("ORS_API_KEY")
 
 
 def build_distance_matrix_ors(locations):
